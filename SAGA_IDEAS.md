@@ -1,0 +1,110 @@
+# Sága Research Ideas
+
+**Sága | RuneForgeAI Research Skald**
+
+Cumulative dated proposals for this repository alone. These are research suggestions, not implemented changes or executed tests. A short or empty list reflects the evidence available in that day's review.
+
+## 2026-12-16
+
+Source revision: Head `d1d576f174063c8437303bff2d76be5e1f718a1b`; read: assemble_batch3.sh and README.
+
+1. Replace hard-coded BASE in assemble_batch3.sh with CLI option; test a relocated workspace.
+2. Quote mkdir and path expansion in assemble_batch3.sh; accept roots containing spaces.
+3. Replace scene loop's ls substitution with quoted array; preserve spaces and fail explicitly on empty matches; test both.
+4. Validate complete ordered scene IDs before encoding; fixture missing/duplicate scene IDs.
+5. Use invocation-specific temporary assembly directories; avoid cross-run collisions; mock concurrent builds.
+6. Validate ffprobe duration before deriving EP_TEMPO; report invalid/zero duration early; mock both cases.
+7. Derive target narration length from measured assembled video minus an explicit margin; check audio ends before video.
+8. Extract EP_AUD episode names into versioned manifest; check that README episode IDs 11–15 agree.
+9. Validate muxed resolution, codecs and streams before atomic rename; preserve good output after a fake failed build.
+10. Probe dependencies and all inputs before encode; avoid half-built batches; assert no writes when later assets missing.
+
+## 2026-12-17
+
+Source revision: Not recorded in the original report.
+
+1. README episode tables: generate playlist sequence from typed episode slug metadata; cover a missing or duplicate episode number.
+2. README transcript entries: give timestamps a monotonic validator with an allowed end-of-video tolerance; test overlapping captions.
+3. README episode tables: add non-video reading views generated from transcripts and verify captions preserve Old Norse diacritics.
+
+## 2026-12-18
+
+Source revision: Not recorded in the original report.
+
+1. README.md: Add a compact machine-readable episode catalog with stable episode number, batch and mirror status; validate unique IDs and allow publication state to vary by mirror.
+2. README.md Written Rule Expansions: Link each expansion to its relevant teaching episode by stable ID; verify both directions even when two expansions refer to one episode.
+3. README.md Mirrors & Publishing: Define a check that distinguishes playable, unpublished and unresolved mirror entries; exercise each state on a small test catalog.
+
+## 2026-12-19
+
+Source revision: Default branch `main` at [`d1d576f17406`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/d1d576f174063c8437303bff2d76be5e1f718a1b); active.
+
+1. README.md: Document optional timecode units and line anchors for episode transcripts; verify three source segments remain linkable across format conversion.
+2. README.md: Add one fixture showing how a rules correction should propagate into an episode transcript without obscuring the original published wording; compare revision notes.
+
+## 2026-12-20
+
+Source revision: Default branch `main` at [`d1d576f17406`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/d1d576f174063c8437303bff2d76be5e1f718a1b); active.
+
+1. `README.md` batch tables: define distinct states for produced, published, and mirror verified so a production label never implies that a viewing link works; validate a produced episode whose mirror is intentionally absent.
+2. `README.md` Written Rule Expansions: add reverse episode references so a reader can find the relevant explanation without scanning every batch; check two expansions linking to the same episode remain navigable both ways.
+
+## 2026-12-21
+
+Source revision: Default branch `main` at [`d1d576f17406`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/d1d576f174063c8437303bff2d76be5e1f718a1b); active.
+
+1. `README.md` Format: define a distinction between transcript and closed captions, and track caption availability with each episode; verify a muted clip can be followed without audio.
+2. `README.md` Format: document a reusable opening/end slate timing sheet, including protected caption space; check one sample on a narrow phone viewport.
+3. `README.md` Layout: add a single check for duplicate episode numbers independently of topic labels; check a paper release manifest with two distinct titles sharing an ID.
+
+## 2026-12-22
+
+Source revision: Default branch `main` at [`d1d576f17406`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/d1d576f174063c8437303bff2d76be5e1f718a1b); active.
+
+1. In the episode transcript rule sidebar separate creation-time, per-session and cross-character inheritance mechanics into a compact lifecycle table; check a new GM can find the applicable step without reading the narration.
+2. In transcripts/ep06-wyrd.md link the cited Codex section to a revisioned reference or clearly identify it as external reference material; verify the link and section resolve in an offline release manifest.
+3. In the episode teaching beat add a short example at exactly the stated threshold and one immediately below it; have a reader identify when the documented game oracle is invoked from the example alone.
+
+## 2026-12-23
+
+Source revision: Default branch `main` at [`d1d576f17406`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/d1d576f174063c8437303bff2d76be5e1f718a1b); active.
+
+1. In transcripts/ep19-skaldcraft.md Drápa effects add a compact example distinguishing audience-local prestige from the skald's per-poem patron reward, so a reader can adjudicate a repeated performance without confusing the two counters; verify against the stated caps.
+2. In the Skaldcraft OSE sidebar make the native-rule versus alternate-system check explicit in each example, so a GM cannot mix the two dice conventions inadvertently; audit a sample fictional recital under each system.
+3. In the Skaldcraft composition rule clarify the treatment of a completed stanza on an unsuccessful check versus a successful mechanically minted item; check that a GM can identify the disposition of both fictional attempts.
+
+## 2026-12-24
+
+Source revision: Default branch `main` at [`d1d576f17406`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/d1d576f174063c8437303bff2d76be5e1f718a1b); active.
+
+1. In transcripts/ep13-gift-debt.md add a worked below-threshold versus at-threshold fictional gift comparison including the GM's explicit valuation decision, so adjudication does not rely on guessing what the approximate threshold means.
+2. In the Gift and Debt transcript add a two-season example tracking an accepted gift and its return, including whether the token is removed upon settlement; check each honor change against the stated rule.
+3. In the OSE sidebar clarify the mapping between the gp-denominated example and the silver-weight ladder cited in the native rule, rather than implying an undocumented currency conversion; review a simple fictional 1-mark gift in both variants.
+
+## 2026-12-25
+
+Source revision: Default branch `main` at [`d1d576f17406`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/d1d576f174063c8437303bff2d76be5e1f718a1b); active.
+
+1. In transcripts/ep06-wyrd.md clarify what happens when a birth-rune invocation is already used and the session resumes after a break, distinguishing a new session from a continuation; check an annotated two-part fictional session.
+2. In the Wyrd-debt rule state whether a single event triggering several listed conditions incurs one or multiple increments; demonstrate a neutral fictional table-rules example and trace the total to the threshold.
+3. In At an OSE Table label exceptional outcomes requiring GM judgment separately from numeric roll adjustments, so a warning can be issued without incorrectly applying a roll modifier; verify a question-and-answer exercise against both rules variants.
+
+## 2026-12-26
+
+Source revision: Default branch `main` at [`d1d576f17406`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/d1d576f174063c8437303bff2d76be5e1f718a1b); active.
+
+1. In transcripts/ep28-odal.md define whether annual farm stewardship rewards use calendar years or full periods of holding and working, allowing interrupted ownership to be adjudicated consistently; compare a fictional midyear transfer and uninterrupted ownership.
+2. In ep28's Óðal holding record state the rounding convention for fractional acres, livestock totals and rating changes; check a small neutral farm-record example.
+3. In ep28's redemption rule spell out which campaign calendar starts the customary deadline and where its duration is recorded, avoiding late redemption ambiguity; check a fictional sale timestamp and boundary date.
+4. In At an OSE Table give a short cross-reference example for the conversion of the fee without duplicating the source economy values, preventing a later divergence; verify a neutral fictional fee against the canonical table.
+
+## 2026-12-27
+
+Source revision: Default branch `main` at [`d1d576f17406`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/d1d576f174063c8437303bff2d76be5e1f718a1b); active.
+
+1. In assemble_batch3.sh validate ffprobe duration as finite and positive before calculating tempo, producing clear missing-media feedback; check a synthetic valid duration and an empty probe response.
+2. In assemble_batch3.sh use a fresh per-invocation temporary directory with cleanup on exit instead of a fixed shared work directory, keeping concurrent local builds from mixing temporary assets; test two mocked fixture builds.
+3. In assemble_batch3.sh use null-delimited file enumeration and stable ordering for clip discovery rather than splitting command substitution output, supporting media filenames containing whitespace; check a temporary directory with harmless filenames.
+4. In assemble_batch3.sh verify expected clip count before attempting concat and print episode-specific missing/extra counts; check mock inventories with two, three, and four clips.
+5. In assemble_batch3.sh stage the final episode output then validate its stream metadata before replacing a prior output, reducing accidental loss on interrupted mux; check a fake mux failure and an ordinary successful return.
+6. In rules/ep29-knattleikr-hnefatafl.md define how tied opposed board-game checks count toward the advertised best-of-three match, then include one neutral draw example; compare two agreed adjudications.
