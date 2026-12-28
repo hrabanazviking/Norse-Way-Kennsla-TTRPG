@@ -108,3 +108,17 @@ Source revision: Default branch `main` at [`d1d576f17406`](https://github.com/hr
 4. In assemble_batch3.sh verify expected clip count before attempting concat and print episode-specific missing/extra counts; check mock inventories with two, three, and four clips.
 5. In assemble_batch3.sh stage the final episode output then validate its stream metadata before replacing a prior output, reducing accidental loss on interrupted mux; check a fake mux failure and an ordinary successful return.
 6. In rules/ep29-knattleikr-hnefatafl.md define how tied opposed board-game checks count toward the advertised best-of-three match, then include one neutral draw example; compare two agreed adjudications.
+
+## 2026-12-28
+
+Default branch `main` at [`7dd58160a97d`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/7dd58160a97db1809d523bb2a155a8b68201b116); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned source/document review; static, proposal only; cumulative SAGA_IDEAS.md checked.
+
+1. Non-code rules documentation: in transcripts/ep32-conduct-ledger.md §The Rule replace unlabeled abbreviated reward/penalty pairs with named ledger columns; check a neutral fictional action that modifies reputation but not fortune.
+2. Non-code rules documentation: in ep32 state whether compound actions meeting several reward descriptions accumulate each row or require GM selection; check a mock table situation where a gift also fulfills a vow.
+3. Non-code rules documentation: in ep32 clarify Hamingja-cap enforcement when the status threshold is crossed from a value already above the cap, and whether recovery changes the cap or restores lost points; check a neutral campaign ledger.
+4. Non-code rules documentation: in ep32 distinguish public table announcement from in-world witnessed information so fictional NPCs do not inherit player-only ledger knowledge; check a mock concealed deed and its later discovery.
+5. Non-code rules documentation: in ep32 identify rows that affect a household, house or named character distinctly from individual totals, and test one fictional multi-actor record across the two systems.
+
+Limitations: Documentation/contract proposals labeled, not code defects or executed tests.
