@@ -122,3 +122,18 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned source
 5. Non-code rules documentation: in ep32 identify rows that affect a household, house or named character distinctly from individual totals, and test one fictional multi-actor record across the two systems.
 
 Limitations: Documentation/contract proposals labeled, not code defects or executed tests.
+
+## 2026-12-29
+
+Default branch `main` at [`5c5ba14f651d`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/5c5ba14f651df60287806a8c233b28c1a8b6723b); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Design/tooling: SYSTEM_VARIANTS.md; cumulative SAGA_IDEAS.md checked.
+
+1. Rules-documentation: in SYSTEM_VARIANTS.md General conversion principles specify roll-under bounds after difficulty modifiers, including impossible and automatic checks; test minimum and maximum synthetic ability scores.
+2. Rules-documentation: in SYSTEM_VARIANTS.md Episode 1 clarify whether one honor expenditure can exceed remaining balance and how no-name-context modifiers are handled; check fictional balances of zero and two.
+3. Rules-documentation: in SYSTEM_VARIANTS.md Episode 3 define whether the forced opposing reroll can be used after the result is revealed, so both systems adjudicate timing consistently; test a neutral mock roll.
+4. Rules-documentation: in SYSTEM_VARIANTS.md Episode 7 specify how tied rolled omens are interpreted and that take-better uses omen ordering rather than numeric magnitude if ordering differs; check a synthetic omen table.
+5. Rules-documentation: in SYSTEM_VARIANTS.md Episode 11 explain whether overlapping oaths can share the daily bonus or each spends its own grant; verify a fictional action satisfying two obligations.
+6. Rules-documentation: in SYSTEM_VARIANTS.md Episode 12 resolve the sign convention for effective ability score modifiers in roll-under checks with a numeric worked example, eliminating ambiguity about better versus worse odds.
+
+Limitations: Static proposal-only inspection; no code executed, fewer than ten where warranted.
