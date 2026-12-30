@@ -137,3 +137,26 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Design/toolin
 6. Rules-documentation: in SYSTEM_VARIANTS.md Episode 12 resolve the sign convention for effective ability score modifiers in roll-under checks with a numeric worked example, eliminating ambiguity about better versus worse odds.
 
 Limitations: Static proposal-only inspection; no code executed, fewer than ten where warranted.
+
+
+## 2026-12-30
+
+Default branch `main` at [`69d850f0f450`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/69d850f0f4508f0356d0ae178ec1f0d8f7f62f39); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Static sample: assemble_batch3.sh, rules/ep30-ship-culture.md; cumulative SAGA_IDEAS.md reviewed; no execution.
+
+1. **assemble_batch3.sh EP_TEMPO** — Replace hardcoded 29.7 and 10-second clip duration with named constants and derive expected total length.
+   - Payoff: Avoid drift if one target changes.
+   - Check: Mock a changed narration padding and compare calculated duration.
+2. **assemble_batch3.sh concat loop** — Validate normalized clip frame counts before concat and distinguish short source from normalization failure.
+   - Payoff: Avoid unexpectedly brief finished episode.
+   - Check: Mock a 7-second clip beside valid 10-second fixtures.
+3. **assemble_batch3.sh audio fit** — Check whether computed tempo fits the selected audio filter range; report unsupported values before rendering clips.
+   - Payoff: Avoid expensive late failure.
+   - Check: Mock tiny and ordinary narration durations.
+4. **assemble_batch3.sh final echo** — Produce a per-episode completion manifest only after each mux succeeds, retaining failures as explicit unknown.
+   - Payoff: Enable selective resume without rebuilding successful episodes.
+   - Check: Mock failure on middle mux and inspect completed entries.
+
+Coverage note: 4 substantive proposals supported by this sampled scope; no padding or runtime proof.
+
