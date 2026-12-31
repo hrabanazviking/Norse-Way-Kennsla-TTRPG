@@ -160,3 +160,22 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Static sample
 
 Coverage note: 4 substantive proposals supported by this sampled scope; no padding or runtime proof.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`fc1fa9a65293`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/fc1fa9a652936bc11e3df2081d1fa9c456d9c125); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **SYSTEM_VARIANTS.md General conversion principles** — Add a compact cross-edition mechanism identifier for each conversion example.
+   - Payoff: Enables review of mechanics independent of translated rule names.
+   - Check: Verify all episode examples map to a single invariant mechanic ID.
+2. **rules/ep29-knattleikr-hnefatafl.md Worked Example** — Add a compact outcome checklist alongside the narrative example.
+   - Payoff: Makes table adjudication easier to validate.
+   - Check: Compare each example result to the stated rule.
+3. **transcripts/ep32-conduct-ledger.md The Rule** — Maintain a structured transcription provenance field distinct from rule revision.
+   - Payoff: Prevents edited transcript wording being interpreted as changed game mechanics.
+   - Check: Compare transcript-only correction with changed rule revision.
+
+Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.
