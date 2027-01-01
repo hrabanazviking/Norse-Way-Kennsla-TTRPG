@@ -179,3 +179,22 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Compare transcript-only correction with changed rule revision.
 
 Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`e2622ca46ff5`](https://github.com/hrabanazviking/Norse-Way-Kennsla-TTRPG/tree/e2622ca46ff5a350389d2483aa6c5bfe99d82415); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **rules/ep30-ship-culture.md Ship maintenance** — Rules: count missed winters: Specify whether paying one winter resets the consecutive neglect counter and when it is evaluated.
+   - Payoff: Consistent adjudication of alternating maintenance.
+   - Check: Walk through paid, missed, paid, missed seasons..
+2. **rules/ep30-ship-culture.md Naming a ship** — Rules: rename anniversary: Define order when captain changes during rename cooldown before next landfall.
+   - Payoff: Avoid conflicting luck rules.
+   - Check: Fictional rename followed by transfer and two landfalls..
+3. **rules/ep30-ship-culture.md Ship as status** — Rules: award once: Give each qualifying voyage an identity and clarify single award if several qualifying events occur.
+   - Payoff: Avoid duplicate honors for one voyage.
+   - Check: One mock journey containing both storm and battle..
+
+Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.
